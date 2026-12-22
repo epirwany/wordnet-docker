@@ -1,0 +1,16 @@
+
+{
+  "cree_specific_jewelry.n.01": {
+    "definition": "An experimental jewelry concept for wordNet.",
+    "pos": "n",
+    "lemmas": ["cree_specific_jewelry"],
+    "hypernyms": ["jewelry.n.01"]
+  },
+  "cree_syllabics.n.01": {
+    "definition": "A writing system used for the Cree language.",
+    "pos": "n",
+    "lemmas": ["Cree syllabics"],
+    "hypernyms": ["script.n.03"]
+  }
+}
+
